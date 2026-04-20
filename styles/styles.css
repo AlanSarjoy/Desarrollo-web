@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.deco-logo {
+    height: 70px;
+    width: auto;
+    margin-top: 10px;
+}
+
+/* CUERPO PROYECTO */
+body {
+    height: 100vh;
+    width: 100vw;
+    display: grid;
+    
+}
+/* --- FIN CUERPO PROYECTO --- */
+
+/* HEADER PROYECTO */
+header {
+    background-color:  lightblue;
+    display: grid;
+    grid-row: 1/2;
+    grid-template-columns: repeat(6, 1fr);
+
+
+}
+
+.nav-menu{
+    display: grid;
+    grid-column: 1/2;
+}
+
+.nav-pages {
+    display: grid;
+    grid-column: 2/6;
+
+}
+
+a{
+    text-decoration: none;
+    color: #FFF4E0;
+    position: relative;
+    font-family: "Roboto Slab", serif;
+}
+
+
+.nav-pages ul {
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: space-between;
+    list-style: none;
+    align-items: center;
+    align-content: center;
+
+}
+
+
+
+/* --- FIN HEADER PYOTECTO --- */ 
+
+
+/* MAIN PROYECTO */
+main {
+    background-color:  lightcoral;
+    display: grid;
+    grid-row: 2/30;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+}
+
+.aside {
+    margin-top: 20px;
+    height: auto;
+    width: 90%;
+    border-radius: 5px;
+    background-color: limegreen;
+    grid-column: 1/2;
+    grid-row: 1/5;
+
+}
+.section1 {
+    margin-top: 20px;
+    height: 90%;
+    width: 90%;
+    border-radius: 5px;
+    background-color: blue;
+    grid-column: 2/3;
+}
+.section2 {
+    margin-top: 20px;
+    height: 90%;
+    width: 90%;
+    border-radius: 5px;
+    background-color: blueviolet;
+    grid-column: 3/4;
+}
+.section3 {
+    margin-top: 20px;
+    height: 90%;
+    width: 90%;
+    border-radius: 5px;
+    background-color: chartreuse;
+    grid-row: 2/3;
+    grid-column: 2/3;
+}
+.section4 {
+    margin-top: 20px;
+    height: 90%;
+    width: 90%;
+    border-radius: 5px;
+    background-color: bisque;
+    grid-row: 2/3;
+    grid-column: 3/4;
+}
+.section5 {
+    margin-top: 20px;
+    height: 90%;
+    width: 90%;
+    border-radius: 5px;
+    background-color: yellow;
+    grid-row: 3/4;
+    grid-column: 2/3;
+}
+.section6 {
+    margin-top: 20px;
+    height: 90%;
+    width: 90%;
+    border-radius: 5px;
+    background-color: crimson;
+    grid-row: 3/4;
+    grid-column: 3/4    ;
+}
+.section7 {
+    margin-top: 20px;
+    height: 90%;
+    width: 90%;
+    border-radius: 5px;
+    background-color: lightslategray;
+    grid-row: 4/5;
+    grid-column: 2/3    ;
+}
+
+
+.section8 {
+    margin-top: 20px;
+    height: 90%;
+    width: 90%;
+    border-radius: 5px;
+    background-color: lightseagreen;
+    grid-row: 4/5;
+    grid-column: 3/4    ;
+}
+.section9    {
+    margin-top: 20px;
+    height: auto;
+    width: 90%;
+    border-radius: 5px;
+    background-color: lightpink;
+    grid-row: 1/5;
+    grid-column: 4/5;
+}
+.section10    {
+    margin-top: 20px;
+    height: auto;
+    border-radius: 5px;
+    background-color: burlywood;
+    grid-row: 5/6;
+    grid-column: 1/6;
+}
+
+
+/* --- FIN MAIN PROYECTO */
+
+
+/* COMIENZO FOOTER PROYECTO */
+footer {
+    background-color:  lightgoldenrodyellow;
+    display: grid;
+    height: auto;
+    grid-row: 30/33;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    align-items: center;
+}
+
+.redes {
+    grid-column: 1/2;
+}
+
+.ow {
+    grid-column: 3/4;
+}
+
+
+/* --- FIN FOOTER PROYECTO /*
+
+
